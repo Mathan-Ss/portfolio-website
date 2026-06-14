@@ -4,18 +4,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Projects | Mathan S</title>
-
-    <meta name="description" content="Projects developed by Mathan S.">
-
+    <meta name="description"
+        content="Explore the projects developed by Mathan S using HTML, CSS, JavaScript, Java, SQL and Python.">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
     <header>
-        <h1>Projects</h1>
+        <h1>My Projects</h1>
 
         <nav aria-label="Main Navigation">
             <ul>
@@ -25,39 +25,88 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
+
+        <button id="theme-toggle">Toggle Theme</button>
     </header>
 
-    <main>
+    <main id="main-content">
 
         <section>
+            <h2>Featured Projects</h2>
 
-            <article>
-                <h2>To-Do List Web Application</h2>
+            <div class="projects-grid">
 
-                <p>
-                    A web application that helps users manage daily tasks by adding, editing,
-                    and deleting tasks.
-                </p>
+                <article class="project-card">
+                    <h3>To-Do List Web Application</h3>
 
-                <p>
-                    Technologies Used: HTML, CSS, JavaScript
-                </p>
+                    <p>
+                        A task management web application that allows users
+                        to create, edit, organize, and delete daily tasks
+                        efficiently.
+                    </p>
 
-            </article>
+                    <p>
+                        <strong>Technologies:</strong>
+                        HTML, CSS, JavaScript
+                    </p>
+                </article>
 
-            <article>
-                <h2>Front-End E-Commerce Website</h2>
+                <article class="project-card">
+                    <h3>Front-End E-Commerce Website</h3>
 
-                <p>
-                    A responsive e-commerce user interface showcasing products and modern web design.
-                </p>
+                    <p>
+                        A modern and responsive e-commerce interface
+                        featuring product listings, navigation menus,
+                        and user-friendly layouts.
+                    </p>
 
-                <p>
-                    Technologies Used: HTML, CSS, JavaScript
-                </p>
+                    <p>
+                        <strong>Technologies:</strong>
+                        HTML, CSS, JavaScript
+                    </p>
+                </article>
 
-            </article>
+            </div>
+        </section>
 
+        <section>
+            <h2>Project Highlights</h2>
+
+            <div class="about-grid">
+
+                <div class="about-card">
+                    <h3>Responsive Design</h3>
+                    <p>
+                        Designed layouts that adapt seamlessly across
+                        mobile, tablet, and desktop devices.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <h3>User Experience</h3>
+                    <p>
+                        Focused on clean interfaces, accessibility,
+                        and intuitive navigation.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <h3>Front-End Development</h3>
+                    <p>
+                        Built responsive user interfaces using
+                        HTML, CSS, and JavaScript.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <h3>Problem Solving</h3>
+                    <p>
+                        Applied logical thinking and programming
+                        concepts to create practical solutions.
+                    </p>
+                </div>
+
+            </div>
         </section>
 
     </main>
@@ -65,6 +114,18 @@
     <footer>
         <p>&copy; 2026 Mathan S</p>
     </footer>
+
+    <script>
+        const btn = document.getElementById("theme-toggle");
+
+        btn.addEventListener("click", () => {
+            if (document.body.dataset.theme === "dark") {
+                document.body.dataset.theme = "light";
+            } else {
+                document.body.dataset.theme = "dark";
+            }
+        });
+    </script>
 
 </body>
 

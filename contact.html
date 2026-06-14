@@ -4,15 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Contact | Mathan S</title>
-
-    <meta name="description" content="Contact Mathan S.">
-
+    <meta name="description"
+        content="Get in touch with Mathan S for collaboration, opportunities, and professional networking.">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
 
     <header>
         <h1>Contact Me</h1>
@@ -25,38 +25,58 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
+
+        <button id="theme-toggle">Toggle Theme</button>
     </header>
 
-    <main>
+    <main id="main-content">
 
         <section>
-
             <h2>Contact Information</h2>
 
-            <p>Email: edu.mathan@gmail.com</p>
-            <p>LinkedIn: Mathan S</p>
-            <p>GitHub: Mathan-Ss</p>
+            <div class="contact-grid">
 
+                <div class="contact-card">
+                    <h3>Email</h3>
+                    <p>edu.mathan@gmail.com</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>LinkedIn</h3>
+                    <p>Mathan S</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>GitHub</h3>
+                    <p>Mathan-Ss</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>Location</h3>
+                    <p>Tamil Nadu, India</p>
+                </div>
+
+            </div>
         </section>
 
         <section>
-
             <h2>Send a Message</h2>
 
             <form>
 
-                <label for="name">Name</label>
+                <label for="name">Full Name</label>
                 <input type="text" id="name" name="name" required>
 
-                <label for="email">Email</label>
+                <label for="email">Email Address</label>
                 <input type="email" id="email" name="email" required>
 
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" required></textarea>
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required>
 
-                <button type="submit">
-                    Send Message
-                </button>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+
+                <button type="submit">Send Message</button>
 
             </form>
 
@@ -67,6 +87,18 @@
     <footer>
         <p>&copy; 2026 Mathan S</p>
     </footer>
+
+    <script>
+        const btn = document.getElementById("theme-toggle");
+
+        btn.addEventListener("click", () => {
+            if (document.body.dataset.theme === "dark") {
+                document.body.dataset.theme = "light";
+            } else {
+                document.body.dataset.theme = "dark";
+            }
+        });
+    </script>
 
 </body>
 

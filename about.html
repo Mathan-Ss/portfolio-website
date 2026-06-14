@@ -4,16 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>About | Mathan S</title>
-
-    <meta name="description" content="Learn more about Mathan S and his skills.">
-
+    <meta name="description" content="Learn more about Mathan S, his education, skills and career objectives.">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
     <header>
         <h1>About Me</h1>
 
@@ -25,35 +21,72 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
+
+        <button id="theme-toggle">Toggle Theme</button>
     </header>
 
-    <main>
+    <main id="main-content">
+
+        <section>
+            <h2>Profile</h2>
+
+            <p>
+                I am Mathan S, a third-year B.Tech Computer Science and Business Systems student at
+                KPR Institute of Engineering and Technology. I am passionate about web development,
+                software engineering, and creating responsive digital experiences.
+            </p>
+        </section>
 
         <section>
             <h2>Education</h2>
 
-            <p>
-                B.Tech Computer Science and Business Systems
-            </p>
+            <div class="about-grid">
 
-            <p>
-                KPR Institute of Engineering and Technology
-            </p>
+                <div class="about-card">
+                    <h3>Degree</h3>
+                    <p>B.Tech Computer Science and Business Systems</p>
+                </div>
 
-            <p>
-                Currently pursuing 3rd Year.
-            </p>
+                <div class="about-card">
+                    <h3>Institution</h3>
+                    <p>KPR Institute of Engineering and Technology</p>
+                </div>
 
+                <div class="about-card">
+                    <h3>Current Year</h3>
+                    <p>3rd Year</p>
+                </div>
+
+                <div class="about-card">
+                    <h3>Focus Area</h3>
+                    <p>Software Development and Web Technologies</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+
+            <div class="skills-grid">
+                <div class="skill-card">HTML</div>
+                <div class="skill-card">CSS</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">Java</div>
+                <div class="skill-card">SQL</div>
+                <div class="skill-card">Python</div>
+            </div>
         </section>
 
         <section>
             <h2>Career Objective</h2>
 
             <p>
-                Aspiring Software Developer with a strong interest in web development and problem solving.
-                Seeking opportunities to enhance technical skills and contribute to real-world projects.
+                Aspiring Software Developer with a strong interest in web development,
+                problem-solving, and building user-friendly applications. Seeking
+                opportunities to apply technical skills, gain industry experience,
+                and contribute to innovative software projects.
             </p>
-
         </section>
 
     </main>
@@ -61,6 +94,18 @@
     <footer>
         <p>&copy; 2026 Mathan S</p>
     </footer>
+
+    <script>
+        const btn = document.getElementById("theme-toggle");
+
+        btn.addEventListener("click", () => {
+            if (document.body.dataset.theme === "dark") {
+                document.body.dataset.theme = "light";
+            } else {
+                document.body.dataset.theme = "dark";
+            }
+        });
+    </script>
 
 </body>
 
